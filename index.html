@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Image centrée zoomée</title>
+
+<style>
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;              /* Coupe ce qui dépasse */
+    display: flex;
+    justify-content: center;      /* Centre horizontalement */
+    align-items: center;          /* Centre verticalement */
+}
+
+.container img {
+    width:700%;
+    height: 190%;
+    object-fit: cover;            /* Remplit l’écran */
+    transform: scale(0.5);          /* Zoom x0.5 */
+}
+</style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="panneau.jpg">
+    </div>
+</body>
+</html>
+
